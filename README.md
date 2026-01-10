@@ -1,6 +1,6 @@
-# Android-Phone-Usage-by-Different-People
+# Android-Usage-by-Different-People
 Android Phone Usage by Different People A community service–based mini project analyzing Android smartphone usage patterns across different age groups through surveys, data visualization, and awareness programs to promote digital literacy and responsible mobile usage.
-# Android Phone Usage by Different People 📱
+# Android Usage by Different People 📱
 
 ## 📌 Project Overview
 This project is a **Community Service & Mini Project** that focuses on analyzing **Android smartphone usage patterns among different groups of people** such as students, professionals, senior citizens, and children.  
